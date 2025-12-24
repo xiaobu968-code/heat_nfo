@@ -1,0 +1,5 @@
+{
+  "name": "FNO Heat Diffusion Lab",
+  "description": "A research dashboard demonstrating Fourier Neural Operators for solving the 2D Heat Diffusion equation.",
+  "requestFramePermissions": []
+}
